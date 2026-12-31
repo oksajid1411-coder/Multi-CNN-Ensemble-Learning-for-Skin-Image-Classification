@@ -102,7 +102,7 @@ The repository includes four trained CNN model files in Keras format. These can 
 
 ## Disclaimer
 
-This project is developed for educational and research purposes. Its predictions should not be considered a medical diagnosis or a substitute for professional medical evaluation.
+This project is developed for educational and research purposes. Its predictions should not be considered a medical diagnosis or a substitute for professional medical evaluation until it is approved by a certified doctor.
 
 ## Author
 
